@@ -1,0 +1,18 @@
+- NIEM is committed to free & open source tools
+    - There's not free open source tooling that can be used to process UML models
+    - We want everyone to be able to do anything required with NIEM models using free open source tools
+- NIEM is not stopping anybody from using UML
+- XML Schema is a very good fit for the requirements of NIEM. NIEM has considered various ways to integrate UML into its governance, management, and implementation, and XML Schema has always shown itself to be preferable, for a number of reasons:
+    - XML Schema provides a simple data model that meets the needs of the NIEM community
+    - XML Schema is defined by simple XML documents that are uniformly understood by tools and easy to process
+    - XML Schema and XML are implemented by a very broad and deep ecosystem of free and open source tools
+    - XML Schema's namespace system, its orientation around reusable data components, and its text-based XML expression makes it a very good fit for the basis of distributed governance of data definitions
+    - Its simple structure and vocabulary make it easy to generate and process
+    - Nearly every programming language has free & open source implementations of XML and XML Schema
+- UML has consistently been a source of complexity, and has not fit NIEM's requirements.
+    - The UML tool stack requires the use of proprietary tools with expensive licenses.
+    - The UML tool stack is implemented by very few tools; there are a large number of tools that implement aspects of UML, but the lack of consistency prohibits interoperability across tools.
+    - The UML interchange format, XMI, is not consistent across tools, limiting interoperability
+    - Critical UML capabilities, like QVT and OCL, are only implemented in Sparx Enterprise Architect and MagicDraw
+- NIEM's effort to engage the UML community, via the NIEM-UML profile, took a lot of effort, but resulted in complex product that was not highly usable, not highly used, and difficult to maintain.
+    - The NIEM-UML profile only supported Sparx EA and MagicDraw, due to its dependence on capabilities only available on those platforms
